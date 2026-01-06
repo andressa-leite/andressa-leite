@@ -2,7 +2,7 @@
 
 💻 **Engenheira da Computação** formada pela **UNINTER**  
 🚀 Desenvolvedora focada em **JavaScript, TypeScript e aplicações Web modernas**  
-📚 Criadora de conteúdo sobre programação e estudos
+📚 Criadora de conteúdo sobre estudos de programação.
 
 ---
 
