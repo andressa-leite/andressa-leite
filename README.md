@@ -9,7 +9,7 @@
 ## ✨ Sobre mim
 
 Sou apaixonada por tecnologia e aprendizado contínuo.  
-Tenho experiência no desenvolvimento de aplicações **front-end e back-end**, criação de **APIs REST**, integração com bancos de dados e deploy em cloud.
+Tenho conhecimentos e prática no desenvolvimento de aplicações **front-end e back-end**, criação de **APIs REST**, integração com bancos de dados e deploy em cloud.
 
 Além disso, gosto de compartilhar conhecimento e documentar meus estudos, ajudando outras pessoas que estão aprendendo programação.
 
