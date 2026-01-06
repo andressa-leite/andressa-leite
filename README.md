@@ -1,16 +1,80 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Andressa Leite!
 
-<!--
-**andressa-leite/andressa-leite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Engenheira da Computação** formada pela **UNINTER**  
+🚀 Desenvolvedora focada em **JavaScript, TypeScript e aplicações Web modernas**  
+📚 Criadora de conteúdo sobre programação e estudos
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ Sobre mim
+
+Sou apaixonada por tecnologia e aprendizado contínuo.  
+Tenho experiência no desenvolvimento de aplicações **front-end e back-end**, criação de **APIs REST**, integração com bancos de dados e deploy em cloud.
+
+Além disso, gosto de compartilhar conhecimento e documentar meus estudos, ajudando outras pessoas que estão aprendendo programação.
+
+---
+
+## 🧠 Tecnologias e Ferramentas
+
+### 🚀 Principais tecnologias
+- **JavaScript (ES6+)**
+- **TypeScript**
+- **HTML5**
+- **CSS3**
+- **Tailwind CSS**
+- **Material UI**
+
+### ⚙️ Frameworks & Back-end
+- **Next.js**
+- **Express.js**
+- **REST APIs**
+- **Postman**
+- **Swagger**
+
+### 🗄️ Bancos de Dados
+- **SQL**
+- **MongoDB**
+- **ORM**
+
+### ☁️ Versionamento & Deploy
+- **Git**
+- **GitHub**
+- **Vercel**
+- **Netlify**
+- **AWS**
+
+---
+
+## 🧪 Outras experiências
+
+- 🐍 **Python** para automação de preenchimento e envio de formulários  
+- 🤖 **Arduino** com **C++**, desenvolvendo projetos embarcados
+
+---
+
+## 📺 Canal no YouTube
+
+No meu canal compartilho:
+- Estudos em programação  
+- Dicas práticas  
+- Conteúdos para quem está iniciando ou se desenvolvendo na área  
+
+🔗 **Acesse:**  
+👉 [youtube.com/@AndressaLeite-dev](https://www.youtube.com/@AndressaLeite-dev)
+
+---
+
+## 🌐 Portfólio
+
+Confira alguns dos meus projetos e experiências:
+
+🔗 **Portfólio:**  
+👉 [andressa-leite-portfolio.netlify.app](https://andressa-leite-portfolio.netlify.app/)
+
+---
+
+## 📫 Vamos conversar?
+
+Fique à vontade para explorar meus repositórios, abrir issues ou entrar em contato.  
+Sempre aberta a aprender, colaborar e trocar ideias 🚀✨
