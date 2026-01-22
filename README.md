@@ -48,7 +48,7 @@ Além disso, gosto de compartilhar conhecimento e documentar meus estudos, ajuda
 
 ## 🧪 Outras experiências
 
-- 🐍 **Python** para automação de preenchimento e envio de formulários  
+- 🐍 **Python** para automação de preenchimento e envio de formulários, Análise de dados e Machine Learning 
 - 🤖 **Arduino** com **C++**, desenvolvendo projetos embarcados
 
 ---
